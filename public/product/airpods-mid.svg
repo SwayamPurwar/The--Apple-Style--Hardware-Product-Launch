@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="AirPods mid render">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef4ff"/>
+      <stop offset="100%" stop-color="#d4e2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g transform="translate(470 210)">
+    <rect x="0" y="180" width="660" height="350" rx="170" fill="#ffffff" stroke="#c8d7f2" stroke-width="12"/>
+    <rect x="90" y="90" width="480" height="250" rx="125" fill="#f8fbff" stroke="#c8d7f2" stroke-width="12"/>
+    <ellipse cx="220" cy="275" rx="52" ry="42" fill="#e8f0ff"/>
+    <ellipse cx="440" cy="275" rx="52" ry="42" fill="#e8f0ff"/>
+    <rect x="310" y="350" width="40" height="120" rx="20" fill="#e8f0ff"/>
+  </g>
+</svg>

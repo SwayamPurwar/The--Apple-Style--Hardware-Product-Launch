@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="AirPods core render">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebf2ff"/>
+      <stop offset="100%" stop-color="#d0defa"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#91a8d8"/>
+      <stop offset="100%" stop-color="#637eaf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g transform="translate(470 170)">
+    <rect x="90" y="120" width="480" height="500" rx="160" fill="#ffffff" stroke="#c7d5f0" stroke-width="12"/>
+    <rect x="160" y="180" width="340" height="260" rx="90" fill="url(#core)"/>
+    <circle cx="235" cy="315" r="34" fill="#d6e3ff"/>
+    <circle cx="425" cy="315" r="34" fill="#d6e3ff"/>
+    <rect x="300" y="470" width="60" height="100" rx="30" fill="#dbe7ff"/>
+  </g>
+</svg>

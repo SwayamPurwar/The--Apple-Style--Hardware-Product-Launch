@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08102b"/>
+      <stop offset="100%" stop-color="#030711"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="rgba(143,220,255,0.34)"/>
+      <stop offset="100%" stop-color="rgba(143,220,255,0)"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e1ebff"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8aa6dc"/>
+      <stop offset="100%" stop-color="#4d6796"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cfddfb"/>
+      <stop offset="100%" stop-color="#a6bcdf"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect width="100%" height="100%" fill="url(#glow)"/>
+
+  <g transform="translate(800 450) rotate(53.48314606741573)">
+    <circle r="215.6629213483146" fill="none" stroke="rgba(179,242,255,0.42)" stroke-width="4"/>
+    <circle r="243.6629213483146" fill="none" stroke="rgba(94,165,255,0.22)" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(800 565)">
+    <rect x="-220" y="-110" width="440" height="220" rx="100" fill="url(#shell)" stroke="rgba(198,215,245,0.72)" stroke-width="6"/>
+    <g transform="translate(0 -39.73033707865169)">
+      <rect x="-220" y="-165" width="440" height="160" rx="90" fill="url(#shell)" stroke="rgba(198,215,245,0.72)" stroke-width="6"/>
+    </g>
+    <rect x="-18" y="-4" width="36" height="96" rx="18" fill="url(#metal)"/>
+  </g>
+
+  <g transform="translate(782.6966292134831 401.46237214198607) rotate(-12.258426966292134)">
+    <ellipse cx="0" cy="0" rx="88" ry="120" fill="url(#shell)" stroke="rgba(190,211,243,0.82)" stroke-width="5"/>
+    <rect x="-24" y="92" width="48" height="210" rx="24" fill="url(#shell)" stroke="rgba(190,211,243,0.82)" stroke-width="5"/>
+    <ellipse cx="52" cy="-10" rx="22" ry="18" fill="url(#core)"/>
+  </g>
+
+  <g transform="translate(817.3033707865169 423.53762785801393) rotate(12.258426966292134)">
+    <ellipse cx="0" cy="0" rx="88" ry="120" fill="url(#shell)" stroke="rgba(190,211,243,0.82)" stroke-width="5"/>
+    <rect x="-24" y="92" width="48" height="210" rx="24" fill="url(#shell)" stroke="rgba(190,211,243,0.82)" stroke-width="5"/>
+    <ellipse cx="-52" cy="-10" rx="22" ry="18" fill="url(#core)"/>
+  </g>
+
+  <text x="80" y="120" fill="rgba(181,227,255,0.9)" font-size="26" font-family="'Space Grotesk', sans-serif" letter-spacing="7">AIRPODS PRO 2 // FRAME 08</text>
+  <text x="80" y="160" fill="rgba(152,196,235,0.75)" font-size="16" font-family="'Space Grotesk', sans-serif" letter-spacing="4">PRERENDERED PRODUCT SEQUENCE</text>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08102b"/>
+      <stop offset="100%" stop-color="#030711"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="rgba(110,221,255,0.34)"/>
+      <stop offset="100%" stop-color="rgba(110,221,255,0)"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a6ebff"/>
+      <stop offset="100%" stop-color="#2d66c2"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5f8bef"/>
+      <stop offset="100%" stop-color="#1f336f"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#36457c"/>
+      <stop offset="100%" stop-color="#0d142f"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect width="100%" height="100%" fill="url(#glow)"/>
+
+  <g transform="translate(800 450) rotate(550.1123595505618)">
+    <circle r="251.19101123595505" fill="none" stroke="rgba(179,242,255,0.56)" stroke-width="4"/>
+    <circle r="279.19101123595505" fill="none" stroke="rgba(94,165,255,0.26)" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(573.4831460674158 375.5061270898537) rotate(-25.325842696629213)">
+    <rect x="-320" y="-105" width="640" height="210" rx="68" fill="url(#top)" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(800 456) rotate(4)">
+    <rect x="-302" y="-95" width="604" height="190" rx="64" fill="url(#mid)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(1026.5168539325844 531.4938729101464) rotate(22.9438202247191)">
+    <rect x="-268" y="-82" width="536" height="164" rx="52" fill="url(#core)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  </g>
+
+  <text x="80" y="120" fill="rgba(181,227,255,0.9)" font-size="26" font-family="'Space Grotesk', sans-serif" letter-spacing="7">AUREA // FRAME 73</text>
+  <text x="80" y="160" fill="rgba(152,196,235,0.75)" font-size="16" font-family="'Space Grotesk', sans-serif" letter-spacing="4">PRERENDERED SEQUENCE</text>
+</svg>
